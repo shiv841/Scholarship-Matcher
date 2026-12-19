@@ -9,7 +9,7 @@ function App() {
   const check = async () => {
     if(!form.name || !form.phone || !form.income || !form.marks){ alert('Pehle pura form bharo'); return }
     setLoading(true)
-    const res = await fetch('https://scholarship-backend.onrender.com/match', {
+    const res = await fetch('https://scholarship-matcher-backend-xb2q.onrender.com', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ name: form.name, phone: form.phone, income: Number(form.income), marks: Number(form.marks), category: form.category })
