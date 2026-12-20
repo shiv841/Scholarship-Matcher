@@ -5,16 +5,16 @@ app = Flask(__name__)
 CORS(app)
 
 scholarships = [
-    {"id": 1, "name": "PM Scholarship Yojana", "max_income": 250000, "min_marks": 60, "category": ["SC","ST","OBC"], "amount": 50000, "last_date": "2026-01-31"},
-    {"id": 2, "name": "Merit Scholarship MP", "max_income": 600000, "min_marks": 75, "category": ["General","OBC","SC","ST"], "amount": 25000, "last_date": "2026-02-15"},
-    {"id": 3, "name": "Girls Education Scholarship", "max_income": 300000, "min_marks": 50, "category": ["SC","ST","OBC","General"], "amount": 30000, "last_date": "2026-01-20"},
-    {"id": 4, "name": "NSP Post Matric Scholarship", "max_income": 250000, "min_marks": 50, "category": ["SC","ST","OBC"], "amount": 40000, "last_date": "2026-02-28"},
-    {"id": 5, "name": "Kisan Putra Scholarship", "max_income": 200000, "min_marks": 55, "category": ["OBC","General","SC","ST"], "amount": 20000, "last_date": "2026-01-25"},
-    {"id": 6, "name": "SC/ST Special Scholarship", "max_income": 250000, "min_marks": 45, "category": ["SC","ST"], "amount": 60000, "last_date": "2026-03-10"},
-    {"id": 7, "name": "OBC Welfare Scholarship", "max_income": 300000, "min_marks": 50, "category": ["OBC"], "amount": 35000, "last_date": "2026-02-20"},
-    {"id": 8, "name": "EWS Scholarship", "max_income": 800000, "min_marks": 65, "category": ["General"], "amount": 45000, "last_date": "2026-03-01"},
-    {"id": 9, "name": "Tribal Development Scholarship", "max_income": 200000, "min_marks": 40, "category": ["ST"], "amount": 55000, "last_date": "2026-01-30"},
-    {"id": 10, "name": "Digital India Student Scholarship", "max_income": 400000, "min_marks": 70, "category": ["General","OBC","SC","ST"], "amount": 28000, "last_date": "2026-02-10"},
+    {"id": 1, "name": "PM Scholarship Yojana", "max_income": 250000, "min_marks": 60, "category": ["SC","ST","OBC"], "amount": 50000, "last_date": "2027-01-31"},
+    {"id": 2, "name": "Merit Scholarship MP", "max_income": 600000, "min_marks": 75, "category": ["General","OBC","SC","ST"], "amount": 25000, "last_date": "2027-02-15"},
+    {"id": 3, "name": "Girls Education Scholarship", "max_income": 300000, "min_marks": 50, "category": ["SC","ST","OBC","General"], "amount": 30000, "last_date": "2027-01-20"},
+    {"id": 4, "name": "NSP Post Matric Scholarship", "max_income": 250000, "min_marks": 50, "category": ["SC","ST","OBC"], "amount": 40000, "last_date": "2027-02-28"},
+    {"id": 5, "name": "Kisan Putra Scholarship", "max_income": 200000, "min_marks": 55, "category": ["OBC","General","SC","ST"], "amount": 20000, "last_date": "2027-01-25"},
+    {"id": 6, "name": "SC/ST Special Scholarship", "max_income": 250000, "min_marks": 45, "category": ["SC","ST"], "amount": 60000, "last_date": "2027-03-10"},
+    {"id": 7, "name": "OBC Welfare Scholarship", "max_income": 300000, "min_marks": 50, "category": ["OBC"], "amount": 35000, "last_date": "2027-02-20"},
+    {"id": 8, "name": "EWS Scholarship", "max_income": 800000, "min_marks": 65, "category": ["General"], "amount": 45000, "last_date": "2027-03-01"},
+    {"id": 9, "name": "Tribal Development Scholarship", "max_income": 200000, "min_marks": 40, "category": ["ST"], "amount": 55000, "last_date": "2027-01-30"},
+    {"id": 10, "name": "Digital India Student Scholarship", "max_income": 400000, "min_marks": 70, "category": ["General","OBC","SC","ST"], "amount": 28000, "last_date": "2027-02-10"},
 ]
 
 @app.route('/')
